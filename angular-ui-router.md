@@ -1,0 +1,1 @@
+安装：cnpm i angular-ui-router --save
